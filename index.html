@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#315BB2">
+  <title>PRJ-25 | Cybercrime Evidence Checklist &amp; Police Complaint Formatter | CyberEvidence Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="CyberEvidence Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3 8.7-7 10-4-1.3-7-5-7-10V5l7-3zm0 3.1L8 6.7v4.2c0 3.2 1.7 5.8 4 7 2.3-1.2 4-3.8 4-7V6.7l-4-1.6zm-1 8.9l-2-2 1.4-1.4 0.6 0.6 3-3L15.4 10l-4.4 4z"/></svg>
+        </span>
+        <span>
+          <strong>CyberEvidence Hub</strong>
+          <small>Organise Digital Evidence. Prepare Your Complaint.</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#complaint" class="nav-link nav-action">Start Complaint</a>
+        <a href="#safety" class="nav-link">Safety Guidance</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- The hash router swaps the home view and guided workflow without a reload. -->
+  <main id="main-content">
+    <section id="home" class="home-view">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Cybercrime Evidence Preparation Platform</span>
+          <h1>Prepare Your Cybercrime Complaint with Confidence</h1>
+          <p>A guided cybersecurity platform designed to help users organise digital evidence, verify checklist completeness, and generate structured police complaint summaries.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-start>Start Preparing Complaint</button>
+            <a class="btn btn-secondary" href="#how-it-works">How It Works</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Preparation summary preview">
+          <div class="hero-panel-top">
+            <span>Complaint preparation</span>
+            <span class="status-pill">Preparation</span>
+          </div>
+          <div class="preview-lines">
+            <div><span class="preview-icon">1</span><span>Choose complaint category</span></div>
+            <div><span class="preview-icon">2</span><span>Describe the incident</span></div>
+            <div><span class="preview-icon">3</span><span>Organise supporting evidence</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice" role="note">
+        <strong>Academic demonstration notice</strong>
+        <span>CyberEvidence Hub is not an official police reporting portal and does not submit complaints to authorities.</span>
+      </div>
+
+      <section id="how-it-works" class="section" aria-labelledby="features-heading">
+        <div class="section-heading">
+          <span class="eyebrow">How it works</span>
+          <h2 id="features-heading">A guided process from incident details to complaint summary</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-number">01</div>
+            <h3>Select a complaint category</h3>
+            <p>Choose from social media account, financial fraud, or fake website complaints.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">02</div>
+            <h3>Organise and review evidence</h3>
+            <p>Follow the category checklist and track prepared, missing, or not applicable items.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">03</div>
+            <h3>Generate Complaint Summary</h3>
+            <p>Review a structured summary and print it or save it as a PDF in your browser.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="category-types" class="section category-section" aria-labelledby="categories-heading">
+        <div class="section-heading">
+          <span class="eyebrow">Supported complaint types</span>
+          <h2 id="categories-heading">Choose the category that matches the incident</h2>
+        </div>
+        <div class="category-overview-grid">
+          <article><h3>Fake social media account</h3><p>Organise profile screenshots, profile URLs, and identity-document preparation records.</p></article>
+          <article><h3>Financial fraud</h3><p>Record transaction details, bank statements, SMS records, and suspicious messages.</p></article>
+          <article><h3>Fake website fraud</h3><p>Record the website URL, incident date, screenshots, and transaction records if applicable.</p></article>
+        </div>
+      </section>
+
+      <section id="safety" class="section safety-section" aria-labelledby="safety-heading">
+        <div>
+          <span class="eyebrow">Privacy and safety</span>
+          <h2 id="safety-heading">Keep sensitive information protected</h2>
+        </div>
+        <ul>
+          <li>Complaint preparation occurs locally in your browser.</li>
+          <li>Do not enter passwords, PINs, CVVs, active OTP values, or full banking credentials.</li>
+          <li>Use fictional information for demonstrations and preserve original evidence separately.</li>
+          <li>Optional demo submission sends only limited fictional text, never selected files or real URLs.</li>
+        </ul>
+      </section>
+    </section>
+
+    <section id="complaint-view" class="complaint-view" hidden>
+      <div class="workflow-shell">
+        <aside class="workflow-progress" aria-label="Complaint preparation progress">
+          <p>Complaint preparation</p>
+          <ol id="progress-list">
+            <li class="active" data-progress="1"><span>1</span><div><strong>Category</strong><small>Select type</small></div></li>
+            <li data-progress="2"><span>2</span><div><strong>Incident</strong><small>Enter details</small></div></li>
+            <li data-progress="3"><span>3</span><div><strong>Evidence</strong><small>Organise files</small></div></li>
+            <li data-progress="4"><span>4</span><div><strong>Review</strong><small>Check checklist</small></div></li>
+            <li data-progress="5"><span>5</span><div><strong>Summary</strong><small>Review summary</small></div></li>
+            <li data-progress="6"><span>6</span><div><strong>Export</strong><small>Print or demo submit</small></div></li>
+          </ol>
+        </aside>
+
+        <div class="workflow-content">
+          <div id="step-1" class="workflow-step" data-step="1">
+            <div class="step-heading"><span>Step 1 of 6</span><h2>Select Complaint Category</h2><p>Choose one category for your complaint summary.</p></div>
+            <!-- Radio values must stay aligned with the category keys in app.js and evidence.js. -->
+            <div class="category-grid" role="radiogroup" aria-label="Complaint category">
+              <label class="category-card">
+                <input type="radio" name="category" value="social">
+                <span class="category-icon" aria-hidden="true">SM</span>
+                <strong>Fake Social Media Account</strong>
+                <small>Fake Facebook, Instagram, or other social media profile</small>
+              </label>
+              <label class="category-card">
+                <input type="radio" name="category" value="financial">
+                <span class="category-icon" aria-hidden="true">FF</span>
+                <strong>Financial Fraud</strong>
+                <small>Unauthorised transactions or fraudulent payment activity</small>
+              </label>
+              <label class="category-card">
+                <input type="radio" name="category" value="website">
+                <span class="category-icon" aria-hidden="true">WF</span>
+                <strong>Fake Website Fraud</strong>
+                <small>Suspicious or fraudulent website incident</small>
+              </label>
+            </div>
+          </div>
+
+          <div id="step-2" class="workflow-step" data-step="2" hidden>
+            <div class="step-heading">
+              <span>Step 2 of 6</span>
+              <h2>Enter Incident Information</h2>
+              <p>Use fictional or safe demonstration details.</p>
+            </div>
+            <form id="incident-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="complainant-name">Complainant name <span>*</span></label>
+                  <input id="complainant-name" name="name" autocomplete="name" maxlength="100" placeholder="Full name">
+                  <small class="field-error" data-error-for="name"></small>
+                </div>
+                <div class="field">
+                  <label for="contact-detail">Contact detail <span>*</span></label>
+                  <input id="contact-detail" name="contact" maxlength="120" placeholder="Safe demonstration email or phone">
+                  <small class="field-error" data-error-for="contact"></small>
+                </div>
+                <div class="field">
+                  <label for="incident-date">Incident date <span>*</span></label>
+                  <input id="incident-date" name="date" type="date">
+                  <small class="field-error" data-error-for="date"></small>
+                </div>
+                <div id="platform-field" class="field" hidden>
+                  <label for="platform-name">Platform name <span>*</span></label>
+                  <input id="platform-name" name="platform" maxlength="60" placeholder="e.g. Instagram">
+                  <small class="field-error" data-error-for="platform"></small>
+                </div>
+                <div id="profile-field" class="field" hidden>
+                  <label for="profile-url">Suspicious profile URL <span>*</span></label>
+                  <input id="profile-url" name="profileUrl" type="url" maxlength="500" placeholder="https://example.com/profile">
+                  <small class="field-error" data-error-for="profileUrl"></small>
+                </div>
+                <div id="website-field" class="field" hidden>
+                  <label for="website-url">Suspicious website URL <span>*</span></label>
+                  <input id="website-url" name="websiteUrl" type="url" maxlength="500" placeholder="https://example.com">
+                  <small class="field-error" data-error-for="websiteUrl"></small>
+                </div>
+              </div>
+              <div class="field full-field">
+                <label for="incident-description">Incident description <span>*</span></label>
+                <textarea id="incident-description" name="description" rows="5" maxlength="2000" placeholder="Describe what happened, in chronological order if possible."></textarea>
+                <small class="field-error" data-error-for="description"></small>
+              </div>
+              <div class="field full-field">
+                <label for="incident-timeline">Incident timeline <small>(optional)</small></label>
+                <textarea id="incident-timeline" name="timeline" rows="3" maxlength="1500" placeholder="Date/time and key event one per line"></textarea>
+              </div>
+            </form>
+          </div>
+
+          <div id="step-3" class="workflow-step" data-step="3" hidden>
+            <div class="step-heading">
+              <span>Step 3 of 6</span>
+              <h2>Organise Supporting Evidence</h2>
+              <p>Select local demonstration files and record what each item shows.</p>
+            </div>
+            <div id="evidence-dynamic" class="evidence-dynamic"></div>
+            <div id="transactions-panel" class="transactions-panel" hidden>
+              <div class="subsection-heading">
+                <div>
+                  <h3>Financial transaction details</h3>
+                  <p>Add each relevant demonstration transaction.</p>
+                </div>
+                <button id="add-transaction" class="btn btn-secondary" type="button">Add Transaction</button>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Bank / service</th>
+                      <th>Amount</th>
+                      <th>Currency</th>
+                      <th>Reference</th>
+                      <th>Description</th>
+                      <th><span class="sr-only">Remove</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="transaction-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="step-4" class="workflow-step" data-step="4" hidden>
+            <div class="step-heading">
+              <span>Step 4 of 6</span>
+              <h2>Review Evidence Checklist</h2>
+              <p>Confirm whether each evidence item is prepared or missing.</p>
+            </div>
+            <div id="checklist-progress" class="checklist-progress"></div>
+            <div id="evidence-checklist" class="evidence-checklist"></div>
+          </div>
+
+          <div id="step-5" class="workflow-step" data-step="5" hidden>
+            <div class="step-heading">
+              <span>Step 5 of 6</span>
+              <h2>Preview Complaint Summary</h2>
+              <p>Review the summary before printing or saving a PDF.</p>
+            </div>
+            <article id="complaint-summary" class="complaint-summary"></article>
+          </div>
+
+          <div id="step-6" class="workflow-step" data-step="6" hidden>
+            <div class="step-heading">
+              <span>Step 6 of 6</span>
+              <h2>Print, Save as PDF, or Submit Demo Complaint</h2>
+              <p>Complete the final output or academic demonstration submission.</p>
+            </div>
+            <div class="export-grid">
+              <section class="export-card">
+                <h3>Print / Save as PDF</h3>
+                <p>Create a professional A4 complaint summary using the browser print dialog.</p>
+                <button id="print-summary" class="btn btn-primary" type="button">Print / Save as PDF</button>
+              </section>
+              <section class="export-card">
+                <h3>Submit Demo Complaint</h3>
+                <p>For academic demonstration only. This submission is not sent to any police authority. Use fictional information only.</p>
+                <p><strong>Data sent:</strong> demo reference, complaint category, fictional complainant label, fictional incident summary, evidence checklist status, timestamp, and non-police notice. No files, real URLs, or other incident details are transmitted.</p>
+                <button id="submit-demo" class="btn btn-secondary" type="button" disabled>Submit Demo Complaint</button>
+                <div id="submission-status" class="submission-status" role="status" aria-live="polite"></div>
+              </section>
+            </div>
+          </div>
+
+          <div id="workflow-errors" class="workflow-errors" role="alert" aria-live="assertive" hidden></div>
+          <div class="workflow-actions">
+            <button id="back-button" class="btn btn-ghost" type="button" hidden>Back</button>
+            <button id="next-button" class="btn btn-primary" type="button">Next</button>
+            <button id="review-button" class="btn btn-primary" type="button" hidden>Review Checklist</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-branding">
+      <strong>CyberEvidence Hub</strong>
+      <span>PRJ-25 | Cybercrime Evidence Checklist &amp; Police Complaint Formatter</span>
+    </div>
+    <p>Academic Demonstration System | Not Connected to Official Police Services</p>
+    <p class="footer-credit">© 2026 CyberEvidence Hub | Designed &amp; Developed by Yalda Ashrafi</p>
+  </footer>
+
+  <!-- Load shared helpers before app.js, which wires them into the workflow. -->
+  <script src="js/navigation.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/evidence.js"></script>
+  <script src="js/transactions.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/complaint.js"></script>
+  <script src="js/pdf.js"></script>
+  <script src="js/formspree.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+@media print {
+  @page { size: A4; margin: 16mm; }
+  body { background: #fff !important; color: #000; font-size: 11pt; }
+  /* Print only the generated summary; navigation and workflow controls are UI. */
+  .site-header, .site-footer, .workflow-progress, .workflow-actions, .step-heading, .workflow-errors, .home-view, .export-grid, .notice { display: none !important; }
+  .complaint-view, .workflow-shell, .workflow-content { display: block !important; min-height: auto; max-width: none; margin: 0; padding: 0; background: #fff; border: 0; box-shadow: none; }
+  .workflow-step { display: none !important; }
+  #step-5 { display: block !important; }
+  .complaint-summary { max-width: none; width: 100%; border: 0; padding: 0; }
+  .summary-review-notice { border: 1px solid #777; background: #fff; color: #000; }
+  .signature-area { break-inside: avoid; page-break-inside: avoid; margin-top: 24px; }
+  .signature-field { break-inside: avoid; page-break-inside: avoid; }
+  .signature-writing-line { height: 58px; }
+  a { text-decoration: none; }
+}
