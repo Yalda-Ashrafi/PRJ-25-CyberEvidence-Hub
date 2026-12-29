@@ -66,6 +66,8 @@ Open `index.html` directly in a modern browser. A local static server is also su
 
 The website's normal preparation flow works without Formspree or a server-side component.
 
+Deployed Website:
+https://yalda-ashrafi.github.io/PRJ-25-CyberEvidence-Hub/
 ## How to Use
 
 1. Select one of the three complaint categories.
